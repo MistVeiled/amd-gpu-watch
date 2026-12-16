@@ -1,0 +1,14 @@
+{
+  "sampleIntervalSeconds": 5,
+  "fullSnapshotIntervalSeconds": 300,
+  "heartbeatIntervalSeconds": 30,
+  "eventPollIntervalSeconds": 10,
+  "eventLookbackMinutesAtStartup": 15,
+  "incidentCooldownMinutes": 8,
+  "incidentTelemetryMinutes": 30,
+  "logRetentionDays": 7,
+  "incidentRetentionDays": 90,
+  "maxDumpCopyMB": 128,
+  "runDxDiag": true,
+  "topProcessCount": 15
+}

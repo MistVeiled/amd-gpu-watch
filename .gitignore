@@ -1,0 +1,15 @@
+# Runtime data generated when testing from source
+data/
+test-data*/
+test-run*/
+test-monitor*/
+test-live*/
+.selftest/
+*.tmp
+*.log
+*.dmp
+*.etl
+*.evtx
+
+# Local configuration overrides
+config.local.json
